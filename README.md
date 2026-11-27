@@ -1,31 +1,21 @@
-# EXP-2-Transfer-Characteristics-of-CE-Amplifier
+/># EXP-2-Transfer-Characteristics-of-CE-Amplifier
 Aim:
 To determine the Transistor characteristics of CE amplifier using LTspice.
-Apparatus Required:
+SOFTWARE REQUIRED:
 LTspice Software
-Theory:
-
-A BJT is a three terminal, two-junction semiconductor device in which the conduction is due to both the charge carriers. Hence it is a bipolar device. BJT is classified into two types - NPN and PNP. A PNP transistor consists of two P type regions with a layer of N type in between, while in an NPN transistor a layer of P is sandwiched between two N type regions. The transistor consists of three terminals emitter, collector and base. The emitter layer is the source of the charge carriers and it is heavily doped with moderate cross-sectional area. The collector collects the charge carriers and hence moderate doping and large cross sectional area. The base region acts a path for the movement of the charge carriers. In order to reduce the recombination of holes and electrons, the base region is lightly doped and is of hollow cross sectional area. Normally the transistor operates with the EB junction forward biased.
-Input Characteristics:
-The input characteristic of a CE configuration is the variation of base current (IB) with base-emitter voltage (VBE) for a constant collector-emitter voltage (VCE).
-Output Characteristics:
-The output characteristic of a CE configuration is the variation of collector current (IC) with collector-emitter voltage (VCE) for a constant base current (IB).
+ 
 Procedure:
-
-Input Characteristics
-i) Connect the circuit as per the circuit diagram.
-ii) Set VCE to a particular value and vary VBE in regular intervals of steps and note down the corresponding IB reading. Repeat the above procedure for different values of VCE.
-iii) Plot the graph: VBE vs IB for a constant VCE.
-Output Characteristics
-i) Connect the circuit as per the circuit diagram.
-ii) Set IB and vary VCE in regular intervals of steps and note down the corresponding IC reading. Repeat the above procedure for different values of IB.
-iii) Plot the graph: VCE vs IC for a constant IB.
+1.Download two files and save in same folder 2.Open LT Spice 3.Go to file--->open UJT_oscillator.cir file 4.Run it 5.Output window will open.In output window go to plot settings---->Add trace--->choose v(e) ,click ok.This is input wave form  6.Now close output window,again run the file,in output window go to plot settings--->Add trace--->choose v(b1) ,this is output waveform.Take snap of both input and output wave form
 
 circuit diagram:
 
+<img width="1920" height="1080" alt="Screenshot 2026-11-27 082627" src="https://github.com/user-attachments/assets/e8e1010d-fd63-4540-87b8-9e3f0091e92b" />
 
-simulation result:
+OUTPUT GRAPH:
 
+<img width="1598" height="507" alt="Image 2026-11-27 at 12 51 46 PM" src="https://github.com/user-attachments/assets/43e5d675-cccb-4a3e-a361-0e08653c0815" />
+
+<img width="1600" height="487" alt=" Image 2026-11-27 at 12 52 17 PM" src="https://github.com/user-attachments/assets/66c12fcb-fe62-4dca-9595-123c09375131" />
 
 
 Result:
