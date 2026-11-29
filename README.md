@@ -5,7 +5,14 @@ SOFTWARE REQUIRED:
 LTspice Software
  
 Procedure:
-1.Download two files and save in same folder 2.Open LT Spice 3.Go to file--->open UJT_oscillator.cir file 4.Run it 5.Output window will open.In output window go to plot settings---->Add trace--->choose v(e) ,click ok.This is input wave form  6.Now close output window,again run the file,in output window go to plot settings--->Add trace--->choose v(b1) ,this is output waveform.Take snap of both input and output wave form
+Input Characteristics
+i) Connect the circuit as per the circuit diagram.
+ii) Set VCE to a particular value and vary VBE in regular intervals of steps and note down the corresponding IB reading. Repeat the above procedure for different values of VCE.
+iii) Plot the graph: VBE vs IB for a constant VCE.
+Output Characteristics
+i) Connect the circuit as per the circuit diagram.
+ii) Set IB and vary VCE in regular intervals of steps and note down the corresponding IC reading. Repeat the above procedure for different values of IB.
+iii) Plot the graph: VCE vs IC for a constant IB.
 
 circuit diagram:
 
